@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+tempCodeRunnerFile.py
+.DS_Store
+.env
+venv/
+.venv/
