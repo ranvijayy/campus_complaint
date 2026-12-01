@@ -231,7 +231,7 @@ http://127.0.0.1:8000/
 
 **Ranvijay Singh Sisodiya**
 
-BCA Student | Backend Developer
+Student | Backend Developer
 
 GitHub: [@ranvijayy](https://github.com/ranvijayy)
 
